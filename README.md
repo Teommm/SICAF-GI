@@ -1,3 +1,4 @@
 # REQUERIMIENTOS
 UML
-<img src="USECASE.png" alt="Diagrama">
+<br>
+<img src="USECASE" alt="Diagrama">
